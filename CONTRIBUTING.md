@@ -1,28 +1,19 @@
 # Contributing
 
-Thanks for helping improve Free Private AI.
+Contributions are welcome: tested bug fixes, accessibility improvements, model setup notes, translations, documentation, and examples.
 
-## What to contribute
+## Guidelines
 
-- New hosted AI providers or local model runners.
-- Corrections to pricing, quotas, model availability, privacy, or retention information.
-- Clearer setup instructions and tested examples.
-- Security improvements and documentation fixes.
+- Keep the app local-first by default.
+- Do not add analytics or external prompt logging.
+- Clearly document any network requests and security implications.
+- Test changes on a clean install when possible.
+- Do not commit model weights, API keys, credentials, or personal data.
+- Keep platform-specific instructions separate and tested.
+- Avoid claiming absolute privacy, unlimited performance, or guaranteed model quality.
 
-## Requirements
+## Report issues
 
-1. Prefer official provider documentation and legal terms.
-2. Include direct source links for factual claims.
-3. Add a `Last reviewed` date to provider pages.
-4. Distinguish confirmed facts from unknown or unverified details.
-5. Never invent free quotas, retention periods, or training policies.
-6. Do not include real API keys, personal data, or private credentials.
-7. Keep language neutral and disclose relevant limitations.
+Include OS, Python version, Ollama version, model name, steps to reproduce, and error output. Remove personal information and secrets first.
 
-## Pull requests
-
-Explain what changed, why it matters, and which official sources support the update. For code examples, state the runtime and test them with dummy data before submitting.
-
-## License
-
-By contributing, you agree that your contributions are provided under the repository's MIT License.
+By submitting a contribution, you agree it may be distributed under this repository's MIT License.

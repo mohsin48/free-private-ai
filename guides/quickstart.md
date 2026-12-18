@@ -1,35 +1,35 @@
 # Quickstart
 
-## Option A: local with Ollama
-
-1. Install Ollama from https://ollama.com/.
-2. Open a terminal.
-3. Pull a small model supported by your hardware:
+1. Install Ollama: https://ollama.com/download
+2. Install Python 3.10 or newer.
+3. Download a model:
 
 ```bash
-ollama pull llama3.2
+ollama pull qwen2.5:3b
 ```
 
-4. Start a chat:
+4. Clone this repository:
 
 ```bash
-ollama run llama3.2
+git clone https://github.com/mohsin48/free-private-ai.git
+cd free-private-ai
 ```
 
-5. Try the Python or curl example in this repository.
+5. Start the app:
 
-## Option B: hosted API
+Windows PowerShell:
 
-1. Choose a provider from the [provider directory](../README.md#hosted-providers).
-2. Read its current pricing, privacy policy, and API terms.
-3. Create an API key.
-4. Store it in an environment variable, never in source code.
-5. Use the provider's current model ID from its console/docs.
-6. Test only with non-sensitive data.
+```powershell
+powershell -ExecutionPolicy Bypass -File .\scripts\start.ps1
+```
 
-## Troubleshooting
+Linux/macOS:
 
-- **Out of memory:** use a smaller or more heavily quantized model.
-- **Slow responses:** reduce context length and concurrent requests.
-- **Authentication error:** check the environment variable and key permissions.
-- **Model not found:** model identifiers change; copy the current ID from official docs.
+```bash
+bash scripts/start.sh
+```
+
+6. Open http://127.0.0.1:8080.
+7. Select the installed model and send a message.
+
+No Python packages need to be installed for the local web app. The optional Python API example requires `pip install requests`.

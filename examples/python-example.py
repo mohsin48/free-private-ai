@@ -1,22 +1,17 @@
-"""Minimal OpenAI-compatible chat example.
+"""Send a chat request to the local Free Private AI server."""
+import requests
 
-Set API_BASE_URL, API_KEY, and MODEL_ID_FROM_YOUR_CONSOLE for your provider.
-For local Ollama, see the Ollama docs and use its current API format.
-Do not commit API keys or send sensitive prompts to unreviewed services.
-"""
-import os
-from openai import OpenAI
+BASE_URL = "http://127.0.0.1:8080/v1"
+MODEL = "qwen2.5:3b"  # Replace with a model shown in the UI.
 
-client = OpenAI(
-    base_url=os.environ["API_BASE_URL"],
-    api_key=os.environ["API_KEY"],
+response = requests.post(
+    f"{BASE_URL}/chat/completions",
+    json={
+        "model": MODEL,
+        "messages": [{"role": "user", "content": "Explain local AI in 3 sentences."}],
+        "stream": False,
+    },
+    timeout=300,
 )
-
-response = client.chat.completions.create(
-    model=os.environ["MODEL_ID_FROM_YOUR_CONSOLE"],
-    messages=[
-        {"role": "user", "content": "Explain privacy-first AI in three sentences."}
-    ],
-)
-
-print(response.choices[0].message.content)
+response.raise_for_status()
+print(response.json()["choices"][0]["message"]["content"])

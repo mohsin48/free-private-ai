@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#09090f">
+  <meta name="description" content="A private local AI chat interface powered by Ollama.">
+  <title>Free Private AI</title>
+  <link rel="stylesheet" href="/app.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="/"><span class="brand-mark">✳</span><span>free private <b>ai</b></span></a>
+      <button id="newChat" class="new-chat">＋ <span>New chat</span></button>
+      <div class="side-label">YOUR WORKSPACE</div>
+      <div class="privacy-card"><span class="live-dot"></span><div><b>Local mode</b><small>Prompts stay on this device</small></div></div>
+      <div class="side-bottom"><a href="https://github.com/mohsin48/free-private-ai" target="_blank" rel="noreferrer">GitHub ↗</a><span>Built by @0x_mohsin</span></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><button id="menuBtn" class="menu-btn" aria-label="Toggle menu">☰</button><div class="model-wrap"><span class="live-dot"></span><select id="modelSelect" aria-label="Choose model"><option>Loading models…</option></select></div><span class="top-status">PRIVATE SESSION</span></header>
+      <section class="chat" id="chat">
+        <div class="welcome" id="welcome">
+          <div class="orb">✳</div><p class="eyebrow">YOUR PERSONAL AI SPACE</p>
+          <h1>Intelligence,<br><span>without the cloud.</span></h1>
+          <p class="welcome-copy">A quiet place to think, create and explore. Your model runs locally through Ollama.</p>
+          <div class="suggestions"><button data-prompt="Explain how local AI works in simple terms.">✦ <span>Explain local AI</span></button><button data-prompt="Give me 5 useful project ideas I can build with Python.">⌘ <span>Build something</span></button><button data-prompt="Help me plan a productive week.">◷ <span>Plan my week</span></button></div>
+        </div>
+        <div id="messages" class="messages" aria-live="polite"></div>
+      </section>
+      <footer class="composer-area"><form id="chatForm" class="composer"><textarea id="prompt" rows="1" placeholder="Message your private AI…" aria-label="Message" required></textarea><button id="sendBtn" type="submit" aria-label="Send message">↑</button></form><div class="footnote"><span>✳ Local model · No cloud AI API</span><span>AI can make mistakes. Verify important information.</span></div></footer>
+    </main>
+  </div>
+  <div id="toast" role="status" class="toast"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
