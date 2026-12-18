@@ -1,0 +1,51 @@
+{
+  "last_reviewed": "2026-12-18",
+  "notice": "Informational directory only. Verify current terms, retention, training use, pricing, and availability with each provider before sending data.",
+  "providers": [
+    {
+      "id": "cloudflare-workers-ai",
+      "name": "Cloudflare Workers AI",
+      "url": "https://developers.cloudflare.com/workers-ai/",
+      "access": "Free daily allocation and paid usage; check current account terms",
+      "training_use": "Verify current service-specific terms",
+      "retention": "Verify current service-specific terms",
+      "notes": "Cloudflare documents 10,000 Neurons/day for its free Workers AI allocation; confirm current eligibility and limits."
+    },
+    {
+      "id": "groq",
+      "name": "Groq",
+      "url": "https://console.groq.com/docs/overview",
+      "access": "Check current console for free tier and rate limits",
+      "training_use": "Verify current API terms",
+      "retention": "Verify current API terms",
+      "notes": "No quota or retention duration asserted."
+    },
+    {
+      "id": "ovhcloud-ai-endpoints",
+      "name": "OVHcloud AI Endpoints",
+      "url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/",
+      "access": "Check current regional offer and pricing",
+      "training_use": "Verify current product terms",
+      "retention": "Verify current product terms",
+      "notes": "Promotions and availability may vary."
+    },
+    {
+      "id": "openrouter",
+      "name": "OpenRouter",
+      "url": "https://openrouter.ai/docs",
+      "access": "Some models may offer free access; check model catalog",
+      "training_use": "Check OpenRouter and upstream model provider policies",
+      "retention": "Check OpenRouter and upstream model provider policies",
+      "notes": "Data handling may depend on the selected upstream provider and routing."
+    },
+    {
+      "id": "google-ai-studio",
+      "name": "Google AI Studio",
+      "url": "https://ai.google.dev/gemini-api/docs",
+      "access": "Free tier subject to model, region, and rate limits",
+      "training_use": "Check current Gemini API terms for the tier used",
+      "retention": "Check current Gemini API terms for the tier used",
+      "notes": "Do not substitute consumer Gemini app policies for API terms."
+    }
+  ]
+}
